@@ -1,0 +1,10 @@
+.footer {
+  padding: 30px 8%;
+  border-top: 1px solid var(--border);
+
+  text-align: center;
+
+  color: var(--muted);
+
+  margin-top: 50px;
+}
