@@ -14,7 +14,7 @@ function About() {
         <h2 className="section-title">About Me</h2>
 
         <p className="section-subtitle">
-          As a Full Stack Developer, I transform ideas into modern web applications that are fast, secure, and scalable. With hands-on experience in React, Node.js, Express.js, and MongoDB, I build responsive user interfaces, robust backend systems, and RESTful APIs while following clean coding practices and industry standards. I enjoy tackling real-world challenges through technology and continuously learning to deliver better software solutions.
+          As a Full Stack Developer, I transform ideas into modern web applications that are fast, secure, and scalable. With hands-on experience in React, Node.js, Express.js, and MongoDB, I build responsive user interfaces, robust backend systems, and RESTful APIs while following clean coding practices and industry standards. 
         </p>
       </motion.div>
  

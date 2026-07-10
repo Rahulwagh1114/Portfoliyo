@@ -22,7 +22,7 @@ const projects = [
 
     tech: ["EJS", "Node.js", "MongoDB"],
 
-    image: "/projects/wanderlust.png",
+    image: "/wanderlustImg.png",
 
     live: "https://your-live-demo.com",
 

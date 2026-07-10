@@ -5,19 +5,19 @@ function Skills() {
   const skillGroups = [
     {
       title: " 💻 Frontend",
-      skills: ["HTML", "CSS", "JavaScript", "React", "Tailwind CSS"],
+      skills: ["React", "JavaScript", "Tailwind CSS", "HTML", "CSS"],
     },
     {
       title: " ⚙️ Backend",
-      skills: ["Node.js", "Express.js", "REST API", "JWT", "Authentication"],
+      skills: ["Node.js", "Express.js", "REST API", "Authentication"],
     },
     {
       title: " 🗄️ Database",
-      skills: ["MongoDB", "MySQL", "PostgreSQL"],
+      skills: ["MongoDB", "MySQL",],
     },
     {
       title: " 🛠️ Tools",
-      skills: ["Git", "GitHub", "Postman", "VS Code", "Docker"],
+      skills: ["Git", "GitHub", "Postman", "VS Code", ],
     },
   ];
 
@@ -31,7 +31,7 @@ function Skills() {
       >
         <h2 className="section-title">Technical Skills</h2>
         <p className="section-subtitle">
-          Technologies and tools I use to build professional full-stack web applications.
+         
         </p>
       </motion.div>
 
