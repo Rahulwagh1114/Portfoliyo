@@ -41,12 +41,12 @@ function Contact() {
           <div className="contact-details">
             <div>
               <span>Email</span>
-              <p>rwagh1710@gmail.com</p>
+              <p>rahulwagh1114@gmail.com</p>
             </div>
 
             <div>
               <span>Location</span>
-              <p>India</p>
+              <p>Nagpur, Maharashtra, India</p>
             </div>
           </div>
         </motion.div>

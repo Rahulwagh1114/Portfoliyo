@@ -16,8 +16,7 @@ function Projects() {
         <h2 className="section-title">Featured Projects</h2>
 
         <p className="section-subtitle">
-          Real-world full-stack applications focused on scalability,
-          clean architecture, and modern UI/UX.
+         
         </p>
       </motion.div>
 

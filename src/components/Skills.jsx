@@ -29,7 +29,7 @@ function Skills() {
         transition={{ duration: 0.7 }}
         viewport={{ once: true }}
       >
-        <h2 className="section-title">Technical Skills</h2>
+        <h3 className="section-title">Technical Skills</h3>
         <p className="section-subtitle">
          
         </p>

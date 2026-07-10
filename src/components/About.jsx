@@ -11,14 +11,14 @@ function About() {
         transition={{ duration: 0.7 }}
         viewport={{ once: true }}
       >
-        <h2 className="section-title">About Me</h2>
+        <h3 className="section-title">About Me</h3>
 
         <p className="section-subtitle">
           As a Full Stack Developer, I transform ideas into modern web applications that are fast, secure, and scalable. With hands-on experience in React, Node.js, Express.js, and MongoDB, I build responsive user interfaces, robust backend systems, and RESTful APIs while following clean coding practices and industry standards. 
         </p>
       </motion.div>
  
-     <h2 style={{marginBottom:"12px",textAlign:"center"}}> Expertise & Achievements</h2> 
+     <h3 style={{marginBottom:"12px",textAlign:"center"}}> <i class="fa-solid fa-medal"></i> Expertise & Achievements</h3> 
 
       <div className="about-cards">
         <motion.div

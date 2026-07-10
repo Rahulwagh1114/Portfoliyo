@@ -7,11 +7,11 @@ const projects = [
 
     tech: ["React", "Node.js", "Express", "MongoDB"],
 
-    image: "/projects/store-rating.png",
+    image: "/storeImg.png",
 
     live: "https://your-live-demo.com",
 
-    github: "https://github.com/yourgithub/store-rating-platform",
+    github: "https://github.com/Rahulwagh1114/Store-Rating-Platform.git",
   },
 
   {
@@ -20,13 +20,13 @@ const projects = [
     description:
       "A modern listing and travel platform with CRUD operations, authentication, image upload, and responsive UI.",
 
-    tech: ["EJS", "Node.js", "MongoDB"],
+    tech: ["JavaScript","EJS", "Node.js","Express.js", "MongoDB"],
 
     image: "/wanderlustImg.png",
 
-    live: "https://your-live-demo.com",
+    live: "https://wanderlust-booking-platform-772j.onrender.com",
 
-    github: "https://github.com/yourgithub/wanderlust",
+    github: "https://github.com/Rahulwagh1114/Wanderlust-Booking-Platform.git",
   },
 
   {
@@ -37,11 +37,11 @@ const projects = [
 
     tech: ["React", "Tailwind", "Framer Motion"],
 
-    image: "/projects/portfolio.png",
+    image: "/PortfoliyoImg.png",
 
-    live: "https://your-live-demo.com",
+    live: "https://celadon-sawine-148f6d.netlify.app/",
 
-    github: "https://github.com/yourgithub/portfolio",
+    github: "https://github.com/Rahulwagh1114/Portfoliyo.git",
   },
 ];
 
