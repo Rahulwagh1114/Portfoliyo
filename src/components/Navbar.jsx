@@ -30,7 +30,7 @@ function Navbar() {
           </a>
         ))}
 
-        <a href="/Rahul_Wagh_Resume.pdf" download className="resume-btn">
+        <a href="/Rahul-Recent_compressed.pdf" download className="resume-btn">
           <Download size={18} />
           Resume
         </a>

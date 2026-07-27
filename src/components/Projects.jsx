@@ -13,7 +13,7 @@ function Projects() {
         transition={{ duration: 0.7 }}
         viewport={{ once: true }}
       >
-        <h2 className="section-title">Featured Projects</h2>
+        <h2 className="section-title">Selected Projects</h2>
 
         <p className="section-subtitle">
          
