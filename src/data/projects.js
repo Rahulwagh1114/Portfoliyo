@@ -4,7 +4,7 @@ const projects = [
     title: "Nexora-AI, AI Workspace & Productivity Platform",
     description:
       "Nexora AI is a modern AI assistant that delivers real-time responses through Gemini and Groq models with chat history support.",
-    tech: ["React", "Node.js", "Express", "MongoDB","Gemini/Groq api"],
+    tech: ["React", "Node.js", "Express", "MongoDB","Gemini/Groq api","Context api"],
 
     image: "/Nexora-Ai.png",
 
@@ -41,20 +41,6 @@ const projects = [
     live: "https://celadon-sawine-148f6d.netlify.app/",
 
     github: "https://github.com/Rahulwagh1114/Portfoliyo.git",
-  },
-   {
-    id: 4,
-    title: "Store Rating Platform",
-    description:
-      "A full-stack role-based store rating platform with authentication, dashboards, filtering, and rating management system.",
-
-    tech: ["React", "Node.js", "Express", "MongoDB"],
-
-    image: "/storeImg.png",
-
-    live: "https://your-live-demo.com",
-
-    github: "https://github.com/Rahulwagh1114/Store-Rating-Platform.git",
   },
 ];
 

@@ -5,15 +5,15 @@ function Skills() {
   const skillGroups = [
     {
       title: " 💻 Frontend",
-      skills: ["React", "JavaScript", "Tailwind CSS", "HTML", "CSS"],
+      skills: ["React", "JavaScript", "Tailwind CSS", "HTML", "CSS","Context Api's"," Responsive Design"],
     },
     {
       title: " ⚙️ Backend",
-      skills: ["Node.js", "Express.js", "REST API", "Authentication"],
+      skills: ["Node.js", "Express.js", "REST API", "Authentication","Middleware"],
     },
     {
       title: " 🗄️ Database",
-      skills: ["MongoDB", "MySQL",],
+      skills: ["MongoDB", "MySQL"," Schema Design","CRUD Operations "],
     },
     {
       title: " 🛠️ Tools",
