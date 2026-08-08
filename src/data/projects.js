@@ -15,6 +15,21 @@ const projects = [
 
   {
     id: 2,
+    title: "Ember & Olive Restaurant",
+    description:
+      "Full-stack restaurant website — animated React frontend, elegant modern UI, and an Express/Nodemailer backend that sends live booking confirmation emails.",
+
+    tech: ["React", "Tailwind", "Framer Motion","Node.js","Express.js","MongoDb","Nodemailer"],
+
+    image: "/Ember-Olive-Restro.png",
+
+    live: "https://ember-olive-resturant.vercel.app/",
+
+    github: "https://github.com/Rahulwagh1114/Ember-olive-Resturant.git",
+  },
+
+  {
+    id: 3,
     title: "Wanderlust Listing Platform",
     description:
       "A modern listing and travel platform with CRUD operations, authentication, image upload, and responsive UI.",
@@ -28,20 +43,7 @@ const projects = [
     github: "https://github.com/Rahulwagh1114/Wanderlust-Booking-Platform.git",
   },
 
-  {
-    id: 3,
-    title: "Portfolio Website",
-    description:
-      "Advanced responsive portfolio website with animations, modern UI, and professional developer branding.",
-
-    tech: ["React", "Tailwind", "Framer Motion"],
-
-    image: "/PortfoliyoImg.png",
-
-    live: "https://celadon-sawine-148f6d.netlify.app/",
-
-    github: "https://github.com/Rahulwagh1114/Portfoliyo.git",
-  },
+  
 ];
 
 export default projects;
