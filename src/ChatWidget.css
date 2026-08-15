@@ -1,0 +1,334 @@
+.nexi-widget {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 999;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Floating button */
+.nexi-fab {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #a855f7, #6366f1, #3b82f6);
+  box-shadow: 0 10px 30px rgba(124, 58, 237, 0.45);
+  transition: transform 0.2s ease;
+}
+.nexi-fab:hover { transform: scale(1.05); }
+
+.nexi-fab-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: rgba(168, 85, 247, 0.3);
+  animation: nexi-ping 1.6s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+@keyframes nexi-ping {
+  75%, 100% { transform: scale(1.6); opacity: 0; }
+}
+
+.nexi-fab-inner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #0b0b14;
+}
+
+/* Panel */
+.nexi-panel {
+  display: flex;
+  flex-direction: column;
+  width: 380px;
+  max-width: 92vw;
+  height: 520px;      /* पहले 600px था, कम कर दिया */
+  background: #0a0a10;
+  border: 1px solid rgba(139, 92, 246, 0.2);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 25px 60px rgba(30, 10, 60, 0.6);
+}
+
+/* Header */
+.nexi-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+.nexi-header-left { display: flex; align-items: center; gap: 10px; }
+.nexi-header-title {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #fff;
+}
+.nexi-sparkle { color: #a78bfa; }
+.nexi-header-sub { font-size: 11px; color: #9ca3af; }
+.nexi-header-actions { display: flex; align-items: center; gap: 2px; color: #9ca3af; }
+.nexi-icon-btn {
+  border: none;
+  background: transparent;
+  color: inherit;
+  padding: 6px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+}
+.nexi-icon-btn:hover { background: rgba(255, 255, 255, 0.06); color: #fff; }
+
+/* Status */
+.nexi-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  font-size: 12px;
+  color: #9ca3af;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+.nexi-status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #22c55e;
+}
+
+/* Body */
+.nexi-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+}
+
+/* Welcome screen */
+.nexi-welcome { display: flex; flex-direction: column; height: 100%; }
+.nexi-welcome-title { font-size: 20px; font-weight: 600; color: #fff; margin: 0; }
+.nexi-welcome-desc { margin-top: 8px; font-size: 13px; line-height: 1.6; color: #9ca3af; }
+.nexi-highlight { color: #c4b5fd; }
+
+.nexi-quick-grid {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.nexi-quick-pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  background: rgba(139, 92, 246, 0.05);
+  color: #ede9fe;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.15s ease;
+}
+.nexi-quick-pill:hover {
+  border-color: rgba(167, 139, 250, 0.6);
+  background: rgba(139, 92, 246, 0.15);
+}
+.nexi-quick-pill-icon { color: #c4b5fd; }
+
+.nexi-welcome-footer {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* Chat messages */
+.nexi-chat { display: flex; flex-direction: column; gap: 16px; }
+
+.nexi-avatar { position: relative; flex-shrink: 0; border-radius: 50%; padding: 2px; background: linear-gradient(135deg, #a855f7, #6366f1, #3b82f6); }
+.nexi-avatar-inner { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; border-radius: 50%; background: #0b0b14; }
+.nexi-avatar-icon { color: #c4b5fd; }
+.nexi-avatar-dot { position: absolute; bottom: -1px; right: -1px; width: 10px; height: 10px; border-radius: 50%; background: #22c55e; box-shadow: 0 0 0 2px #0b0b14; }
+
+.nexi-bot-row { display: flex; align-items: flex-start; gap: 10px; }
+.nexi-bot-col { max-width: 78%; }
+.nexi-bot-bubble {
+  background: #15151f;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 16px 16px 16px 4px;
+  padding: 12px 14px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #e5e7eb;
+}
+.nexi-bot-time { margin-top: 4px; padding-left: 4px; font-size: 11px; color: #6b7280; }
+.nexi-bold { font-weight: 600; color: #fff; margin: 0 0 6px; }
+.nexi-list { margin: 6px 0 0; padding-left: 18px; color: #d1d5db; }
+
+.nexi-user-row { display: flex; justify-content: flex-end; }
+.nexi-user-col { max-width: 78%; }
+.nexi-user-bubble {
+  background: linear-gradient(135deg, #7c3aed, #4f46e5);
+  color: #fff;
+  border-radius: 16px 16px 4px 16px;
+  padding: 10px 14px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.nexi-user-time {
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  padding-right: 4px;
+  font-size: 11px;
+  color: #6b7280;
+}
+.nexi-check-icon { color: #a78bfa; }
+
+.nexi-skills-wrap { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 6px; }
+.nexi-skill-pill {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.05);
+  font-size: 11px;
+  color: #e5e7eb;
+}
+.nexi-skill-dot { width: 6px; height: 6px; border-radius: 50%; }
+
+/* Typing indicator */
+.nexi-typing {
+  display: flex;
+  gap: 4px;
+  background: #15151f;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 16px 16px 16px 4px;
+  padding: 12px 16px;
+}
+.nexi-typing-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #a78bfa;
+  animation: nexi-bounce 1.2s infinite ease-in-out;
+}
+.nexi-typing-dot:nth-child(2) { animation-delay: 0.15s; }
+.nexi-typing-dot:nth-child(3) { animation-delay: 0.3s; }
+@keyframes nexi-bounce {
+  0%, 80%, 100% { transform: translateY(0); }
+  40% { transform: translateY(-4px); }
+}
+
+/* Bottom quick actions */
+.nexi-bottom-actions {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 10px 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+.nexi-bottom-pill {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.05);
+  color: #d1d5db;
+  font-size: 12px;
+  cursor: pointer;
+}
+.nexi-bottom-pill:hover { border-color: rgba(167, 139, 250, 0.5); color: #ddd6fe; }
+
+/* Input row */
+.nexi-input-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 14px 12px;
+  padding: 6px 6px 6px 12px;
+  border: 1px solid rgba(139, 92, 246, 0.25);
+  border-radius: 999px;
+  background: #14141f;
+}
+.nexi-input-row:focus-within {
+  border-color: rgba(167, 139, 250, 0.6);
+}
+.nexi-attach-btn {
+  flex-shrink: 0;
+  border: none;
+  background: transparent;
+  color: #6b7280;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.nexi-attach-btn:hover { background: rgba(255, 255, 255, 0.06); color: #d1d5db; }
+.nexi-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #f3f4f6;
+  font-size: 13px;
+}
+.nexi-input::placeholder { color: #6b7280; }
+.nexi-send-btn {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  background: linear-gradient(135deg, #7c3aed, #4f46e5);
+}
+.nexi-send-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+.nexi-footer-note {
+  text-align: center;
+  font-size: 10.5px;
+  color: #4b5563;
+  padding-bottom: 10px;
+  margin: 0;
+}
+
+/* Custom thin scrollbar for bottom quick-actions */
+.nexi-bottom-actions {
+  scrollbar-width: thin;                 /* Firefox */
+  scrollbar-color: rgba(139, 92, 246, 0.35) transparent; /* Firefox */
+}
+.nexi-bottom-actions::-webkit-scrollbar {
+  height: 4px;                            /* पतला — पहले जो मोटा दिख रहा था */
+}
+.nexi-bottom-actions::-webkit-scrollbar-track {
+  background: transparent;
+}
+.nexi-bottom-actions::-webkit-scrollbar-thumb {
+  background: rgba(139, 92, 246, 0.35);   /* हल्का violet, theme जैसा */
+  border-radius: 999px;
+}
+.nexi-bottom-actions::-webkit-scrollbar-thumb:hover {
+  background: rgba(167, 139, 250, 0.55);
+}
