@@ -33,12 +33,12 @@ function Footer() {
          <a href="#home" className="logo">
         Rahul <span>Wagh</span>
       </a>
-      <h2>Software Developer & Freelancer</h2>
-      <p>Building real-world full-stack applications For Businesses <br/> to solve their digial problems.</p>
+      <h2 className="subTitleFooter">Software Developer & Freelancer</h2>
+      <p>Building modern, scalable web applications that help <br/> businesses to solve real-world problems and <br/> turn ideas into digital success.</p>
       </div>
       <div className="footerLinks">
          {navLinks.map((link,index)=>(
-          <a key={index} src={link.path}>{link.name}</a>
+         <a key={index} href={link.path}>{link.name}</a>
          ))}
       </div>
       <div>
@@ -47,7 +47,7 @@ function Footer() {
       </div>
 
       <p>
-        © 2026 Rahul Wagh. Built with React and modern UI design.
+        © 2026 Rahul Wagh. All rights reserved.
       </p>
     </footer>
   );

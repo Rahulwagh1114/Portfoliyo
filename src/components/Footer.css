@@ -1,17 +1,112 @@
 .footer {
-  padding: 30px 8%;
-  border-top: 1px solid var(--border);
+  position: relative;
+  margin-top: 60px;
+  padding: 55px 8% 22px;
+  background: rgba(11, 17, 32, 0.9);
+}
 
+/* upar gradient line */
+.footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--primary),
+    var(--secondary),
+    transparent
+  );
+}
+
+.footerData {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 40px;
+  padding-bottom: 35px;
+  border-bottom: 1px solid var(--border);
+}
+
+.subTitleFooter {
+  margin: 8px 0 12px;
+  font-size: 1rem;
+  color: var(--primary);
+}
+
+.footerData p {
+  font-size: 0.9rem;
+  line-height: 1.7;
   color: var(--muted);
+}
 
-  margin-top: 50px;
+.footerLinks {
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  justify-content: center;
+  align-content: start;
+  gap: 14px 40px;
 }
-.footerData{
-  display: flex;
-  justify-content: space-around;
+
+.footerLinks a {
+  font-size: 0.92rem;
+  color: var(--muted);
+  transition: color 0.3s ease, translate 0.3s ease;
 }
-.footerLinks{
+
+.footerLinks a:hover {
+  color: var(--primary);
+  translate: 4px 0;
+}
+
+.footer .connectLinks {
   display: flex;
-  flex-direction: column;
-  gap: 10px;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.footer .connectLinks i {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.footer .connectLinks a:hover i,
+.footer .connectLinks a:active i {
+  color: #fff;
+  border-color: transparent;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  transform: translateY(-4px);
+}
+
+.footer > p {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+@media (max-width: 768px) {
+  .footerData {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    text-align: center;
+  }
+
+  .footerData br {
+    display: none;
+  }
+
+  .footer .connectLinks {
+    justify-content: center;
+  }
 }

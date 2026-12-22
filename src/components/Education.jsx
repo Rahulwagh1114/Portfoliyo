@@ -16,7 +16,7 @@ const education = [
     degree: "Diploma in Computer Engineering",
     institute: "Government Polytechnic Institute, Jintur",
     duration: " Aug 2021 – Jun 2023",
-    score: "72.6 %",
+    score: "72.6%",
     logo: "",
     description: "",
   },
