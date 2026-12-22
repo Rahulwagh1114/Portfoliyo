@@ -1,0 +1,149 @@
+.education {
+  overflow-x: hidden;
+}
+
+.timeline {
+  position: relative;
+  max-width: 1150px;
+  margin: 40px auto 0;
+}
+
+/* beech wali line */
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  transform: translateX(-50%);
+  background: linear-gradient(var(--primary), var(--secondary));
+  opacity: 0.6;
+}
+
+.timeline-item {
+  position: relative;
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 40px;
+}
+
+.timeline-item:nth-child(even) {
+  justify-content: flex-end;
+}
+
+.timeline-dot {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  overflow: hidden;
+  border-radius: 50%;
+  border: 3px solid var(--primary);
+  background: #0b1120;
+  color: var(--primary);
+  font-size: 1.4rem;
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.45);
+}
+
+.timeline-dot img,
+.edu-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #fff;
+}
+
+.edu-card {
+  width: calc(50% - 58px);
+  padding: 28px;
+  text-align: left;
+  border-radius: 16px;
+  background: rgba(17, 24, 39, 0.75);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  box-shadow: 0 0 30px rgba(56, 189, 248, 0.1);
+}
+
+.edu-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.edu-logo {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 56px;
+  overflow: hidden;
+  border-radius: 8px;
+  background: rgba(56, 189, 248, 0.12);
+  color: var(--primary);
+  font-size: 1.7rem;
+}
+
+.edu-card h3 {
+  font-size: 1.15rem;
+  line-height: 1.35;
+  color: var(--text);
+}
+
+.edu-card h4 {
+  margin: 4px 0;
+  font-size: 0.9rem;
+  color: var(--primary);
+}
+
+.edu-card span {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.edu-card strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.edu-card p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+@media (max-width: 768px) {
+  .timeline::before,
+  .timeline-dot {
+    left: 22px;
+  }
+
+  .timeline-dot {
+    width: 44px;
+    height: 44px;
+  }
+
+  .timeline-item,
+  .timeline-item:nth-child(even) {
+    justify-content: flex-end;
+  }
+
+  .edu-card {
+    width: calc(100% - 60px);
+    padding: 18px;
+  }
+
+  .edu-logo {
+    display: none;
+  }
+}
+

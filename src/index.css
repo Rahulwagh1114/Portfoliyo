@@ -86,12 +86,19 @@ section {
 
 .btn-outline {
   background: rgba(255, 255, 255, 0.03);
-  color: var(--text);
+  border: 1px solid var(--primary);
+  color: var(--primary);
+  font-weight: bold;
+  font-size: 14px;
+  transition: all 0.3s ease;
 }
 
 .btn-outline:hover {
-  border-color: var(--primary);
-  color: var(--primary);
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  border-color: transparent;
+  color: #fff;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(56, 189, 248, 0.35);
 }
 
 .card {

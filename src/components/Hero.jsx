@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
+import { Menu, X, Download } from "lucide-react";
 import "./Hero.css";
 
 function Hero() {
@@ -30,19 +31,8 @@ function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9 }}
         >
-          A Full Stack Developer specializing in the MERN stack. I build scalable, responsive, and user-focused web applications with clean architecture and modern technologies.
+       I'm a Software Engineer and Freelancer passionate about transforming ideas into powerful digital solutions. <br/><br/> I specialize in the MERN Stack, JavaScript, TypeScript, React, and modern web technologies, And building real-world full-stack applications with fast, secure, and scalable applications. with clean UI, secure authentication, and well-structured REST APIs. <br/><br/> I focus on creating responsive, user-friendly experiences and helping startups, entrepreneurs, and businesses turn their visions into impactful web applications.
         </motion.h2>
-
-        <motion.p
-          className="hero-description"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 1.1 }}
-        >
-          Turning ideas into fast, secure, and scalable web applications.Passionate about building real-world full-stack applications with
-          clean UI, secure authentication, REST APIs, and responsive user
-          experiences.
-        </motion.p>
 
         <motion.div
           className="hero-buttons"
@@ -54,24 +44,10 @@ function Hero() {
             View Projects
             <ArrowRight size={18} />
           </a>
-
-          <a
-            href="https://github.com/Rahulwagh1114"
-            target="_blank"
-            rel="noreferrer"
-            className="btn btn-outline"
-          >
-            GitHub
-          </a>
-
-          <a
-            href="https://linkedin.com/in/Rahulwagh1114"
-            target="_blank"
-            rel="noreferrer"
-            className="btn btn-outline"
-          >
-            LinkedIn
-          </a>
+            <a href="/Rahul-Recent_compressed.pdf" download className="resume-btn">
+          <Download size={18} />
+          Resume
+        </a>
         </motion.div>
       </div>
 

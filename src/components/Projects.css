@@ -5,113 +5,143 @@
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 35px;
+  gap: 32px;
 }
 
 .project-card {
+  display: flex;
+  flex-direction: column;
   overflow: hidden;
-
-  border-radius: 28px;
+  border-radius: 22px;
   background: rgba(17, 24, 39, 0.75);
-
-  border: 1px solid var(--border);
-
-  transition: 0.4s ease;
-
+  border: 1px solid rgba(56, 189, 248, 0.2);
   backdrop-filter: blur(12px);
+  box-shadow: 0 0 30px rgba(56, 189, 248, 0.08);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
 .project-card:hover {
-  transform: translateY(-10px);
-
-  border-color: rgba(56, 189, 248, 0.4);
-
-  box-shadow:
-    0 18px 45px rgba(0, 0, 0, 0.4),
-    0 0 35px rgba(56, 189, 248, 0.12);
+  border-color: rgba(56, 189, 248, 0.5);
+  box-shadow: 0 0 40px rgba(99, 102, 241, 0.25);
 }
 
 .project-image-wrapper {
-  width: 100%;
-  height: 260px;
+  height: 230px;
+  margin: 16px 16px 0;
   overflow: hidden;
+  border-radius: 14px;
+  border: 1px solid var(--border);
 }
 
 .project-image {
   width: 100%;
   height: 100%;
-  border-radius: 6px;
   object-fit: cover;
-  
-
-  transition: 0.5s ease;
+  object-position: top;
+  transition: transform 0.5s ease;
 }
 
 .project-card:hover .project-image {
-  transform: scale(1.08);
+  transform: scale(1.05);
 }
 
 .project-content {
-  padding: 30px;
+  flex: 1; /* buttons hamesha neeche rahenge */
+  padding: 26px 24px 20px;
+}
+
+.project-category {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--primary);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
 }
 
 .project-content h3 {
-  font-size: 1.2rem;
-  margin-bottom: 18px;
+  margin-bottom: 12px;
+  font-size: 1.25rem;
+  line-height: 1.35;
+  color: var(--text);
 }
 
 .project-content p {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-bottom: 20px;
   color: var(--muted);
-  line-height: 1.4;
-  margin-bottom: 10px;
+  font-size: 0.92rem;
+  line-height: 1.6;
 }
 
 .project-tech {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
-
-  margin-bottom: 23px;
+  gap: 8px;
 }
 
 .project-tech span {
-  padding: 5px 10px;
-
+  padding: 5px 12px;
   border-radius: 999px;
-
   background: rgba(56, 189, 248, 0.08);
-
-  border: 1px solid rgba(56, 189, 248, 0.16);
-
+  border: 1px solid rgba(56, 189, 248, 0.2);
   color: var(--primary);
-
-  font-size: 0.85rem;
+  font-size: 0.8rem;
   font-weight: 600;
 }
 
 .project-links {
   display: flex;
-  gap: 18px;
+  gap: 12px;
+  padding: 16px 24px 20px;
+  border-top: 1px solid var(--border);
 }
 
 .project-links a {
+  flex: 1;
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 8px;
-
+  padding: 11px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.03);
   color: var(--text);
-
+  font-size: 0.9rem;
   font-weight: 600;
-
   transition: 0.3s ease;
 }
 
-.project-links a:hover {
-  color: var(--primary);
+.project-links a.live-btn {
+  border-color: transparent;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: #fff;
 }
 
-@media (max-width: 992px) {
+.project-links a:hover {
+  transform: translateY(-3px);
+  border-color: var(--primary);
+  box-shadow: 0 8px 22px rgba(56, 189, 248, 0.25);
+}
+
+@media (max-width: 1200px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
   .projects-grid {
     grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .project-image-wrapper {
+    height: 200px;
   }
 }

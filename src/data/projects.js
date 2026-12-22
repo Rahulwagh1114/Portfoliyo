@@ -1,6 +1,7 @@
 const projects = [
   {
     id: 1,
+     category: "Full-Stack Web Application",
     title: "Nexora-AI, AI Workspace & Productivity Platform",
     description:
       "Nexora AI is a modern AI assistant that delivers real-time responses through Gemini and Groq models with chat history support.",
@@ -15,6 +16,7 @@ const projects = [
 
   {
     id: 2,
+    category: "Full-Stack Web Application",
     title: "Ember & Olive Restaurant",
     description:
       "Full-stack restaurant website — animated React frontend, elegant modern UI, and an Express/Nodemailer backend that sends live booking confirmation emails.",
@@ -30,6 +32,7 @@ const projects = [
 
   {
     id: 3,
+    category: "Full-Stack Web Application",
     title: "Wanderlust Listing Platform",
     description:
       "A modern listing and travel platform with CRUD operations, authentication, image upload, and responsive UI.",
