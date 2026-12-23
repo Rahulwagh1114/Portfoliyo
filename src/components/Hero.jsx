@@ -44,7 +44,7 @@ function Hero() {
             View Projects
             <ArrowRight size={18} />
           </a>
-            <a href="/Rahul-Recent_compressed.pdf" download className="resume-btn">
+            <a href="/Rahul-Ressume-or.pdf" download className="resume-btn">
           <Download size={18} />
           Resume
         </a>

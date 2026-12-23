@@ -1,11 +1,26 @@
 const projects = [
-  {
+
+   {
     id: 1,
+     category: "Full-Stack Web Application",
+    title: "BillKhata: Multi-tenant Billing & Invoicing SaaS for Small Businesses",
+    description:
+      "Built a full-stack MERN billing SaaS where multiple businesses sign up and manage customers, products, invoices with every record and send invoices automatically to whatsApp ",
+    tech: ["React", "Node.js", "Express", "MongoDB","JavaScript","JWT","Context api"," WhatsApp Cloud API ","Email OTP",],
+
+    image: "/Billkhata.png",
+
+    live: "https://bill-khata-murex.vercel.app/",
+
+    github: "https://github.com/Rahulwagh1114/BillKhata.git",
+  },
+  {
+    id: 2,
      category: "Full-Stack Web Application",
     title: "Nexora-AI, AI Workspace & Productivity Platform",
     description:
       "Nexora AI is a modern AI assistant that delivers real-time responses through Gemini and Groq models with chat history support.",
-    tech: ["React", "Node.js", "Express", "MongoDB","Gemini/Groq api","Context api"],
+    tech: ["React", "Node.js", "Express", "MongoDB","JavaScript","Gemini/Groq api","Context api","Responsive"],
 
     image: "/Nexora-Ai.png",
 
@@ -15,13 +30,13 @@ const projects = [
   },
 
   {
-    id: 2,
+    id: 3,
     category: "Full-Stack Web Application",
     title: "Ember & Olive Restaurant",
     description:
       "Full-stack restaurant website — animated React frontend, elegant modern UI, and an Express/Nodemailer backend that sends live booking confirmation emails.",
 
-    tech: ["React", "Tailwind", "Framer Motion","Node.js","Express.js","MongoDb","Nodemailer"],
+    tech: ["React", "Tailwind", "Framer Motion","Node.js","Express.js","MongoDb","JavaScript","Nodemailer"],
 
     image: "/Ember-Olive-Restro.png",
 
@@ -31,7 +46,7 @@ const projects = [
   },
 
   {
-    id: 3,
+    id: 4,
     category: "Full-Stack Web Application",
     title: "Wanderlust Listing Platform",
     description:

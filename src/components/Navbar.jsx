@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import "./Navbar.css";
 
@@ -27,8 +27,40 @@ const socials = (
   </div>
 );
 
+
 function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
+
+  const [active, setActive] = useState("#home");
+
+useEffect(() => {
+  const handleScroll = () => {
+    let current = "#home";
+    let currentTop = -Infinity;
+
+    navLinks.forEach(({ path }) => {
+      const section = document.querySelector(path);
+      if (!section) return;
+
+      const top = section.getBoundingClientRect().top;
+      if (top <= 150 && top > currentTop) {
+        current = path;
+        currentTop = top;
+      }
+    });
+
+    // page ke end par last link (Contact) active
+    if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 5) {
+      current = "#contact";
+    }
+
+    setActive(current);
+  };
+
+  handleScroll();
+  window.addEventListener("scroll", handleScroll);
+  return () => window.removeEventListener("scroll", handleScroll);
+}, []);
 
   return (
     <nav className="navbar">
@@ -37,11 +69,16 @@ function Navbar() {
       </a>
 
       <div className={isOpen ? "nav-links active" : "nav-links"}>
-        {navLinks.map((link) => (
-          <a key={link.name} href={link.path} onClick={() => setIsOpen(false)}>
-            {link.name}
-          </a>
-        ))}
+       {navLinks.map((link) => (
+  <a
+    key={link.name}
+    href={link.path}
+    className={active === link.path ? "current" : ""}
+    onClick={() => setIsOpen(false)}
+  >
+    {link.name}
+  </a>
+))}
 
         <div className="mobile-actions">
           <button className="btn hire-btn">Hire Me</button>
